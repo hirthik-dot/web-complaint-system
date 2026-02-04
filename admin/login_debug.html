@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - DEBUG</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Admin Login - DEBUG MODE</h1>
+        
+        <div class="form-container">
+            <form action="../php/admin_login_debug.php" method="POST">
+                
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" value="admin" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="text" id="password" name="password" value="admin123" required>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-block">Test Login</button>
+            </form>
+            
+            <p class="text-center mt-20">
+                <a href="login.html">← Back to Normal Login</a>
+            </p>
+        </div>
+        
+        <div style="margin-top: 30px; padding: 15px; background: #fff3cd; border-radius: 10px; border-left: 4px solid #ffc107;">
+            <strong>Debug Mode:</strong> This page will show you exactly what's happening during login.
+        </div>
+    </div>
+</body>
+</html>

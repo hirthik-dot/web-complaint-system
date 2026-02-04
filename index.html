@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Complaint Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-university"></i> College Complaint Management System</h1>
+        
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="icon"><i class="fas fa-file-alt"></i></div>
+                <p>Submit Complaints</p>
+            </div>
+            <div class="stat-card">
+                <div class="icon"><i class="fas fa-chart-line"></i></div>
+                <p>Track Status</p>
+            </div>
+            <div class="stat-card">
+                <div class="icon"><i class="fas fa-check-circle"></i></div>
+                <p>Get Resolved</p>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+            <h2>Welcome! Please select your role:</h2>
+            
+            <div style="margin-top: 30px;">
+                <a href="student/login.html" class="btn btn-primary" style="margin: 10px; padding: 20px 40px; font-size: 1.2em;">
+                    <i class="fas fa-user-graduate"></i> Student Login
+                </a>
+                
+                <a href="admin/login.html" class="btn btn-primary" style="margin: 10px; padding: 20px 40px; font-size: 1.2em;">
+                    <i class="fas fa-user-shield"></i> Admin Login
+                </a>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <p>New student? <a href="student/register.html"><i class="fas fa-user-plus"></i> Register here</a></p>
+            </div>
+        </div>
+        
+        <div class="alert alert-info" style="margin-top: 50px;">
+            <h3 style="text-align: center; color: #2563eb; margin-bottom: 10px;">
+                <i class="fas fa-info-circle"></i> About This System
+            </h3>
+            <p style="text-align: center; color: #1e40af; line-height: 1.8;">
+                This system allows students to submit complaints regarding various college facilities
+                and track their resolution status. Admins can manage all complaints efficiently and
+                provide timely responses to students.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

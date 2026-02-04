@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <h2><i class="fas fa-tachometer-alt"></i> Admin Dashboard</h2>
+            <a href="../php/logout.php" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </div>
+        
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="icon"><i class="fas fa-tasks"></i></div>
+                <p>Manage Complaints</p>
+                <a href="manage_complaints.html" class="btn btn-primary" style="margin-top: 15px; background: white; color: #2563eb; border: 2px solid #2563eb;">
+                    <i class="fas fa-cog"></i> View All Complaints
+                </a>
+            </div>
+            
+            <div class="stat-card">
+                <div class="icon"><i class="fas fa-tools"></i></div>
+                <p>System Management</p>
+                <p style="margin-top: 15px; font-size: 0.9em;">Update Status & Respond</p>
+            </div>
+        </div>
+        
+        <div class="alert alert-info" style="margin-top: 30px;">
+            <h3 style="color: #2563eb;"><i class="fas fa-user-cog"></i> Admin Responsibilities</h3>
+            <ul style="line-height: 2; color: #1e40af; margin-left: 20px; margin-top: 10px;">
+                <li>Review all student complaints</li>
+                <li>Filter complaints by category</li>
+                <li>Update complaint status (Pending → In Progress → Resolved)</li>
+                <li>Provide detailed responses to students</li>
+                <li>Ensure timely resolution of issues</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
